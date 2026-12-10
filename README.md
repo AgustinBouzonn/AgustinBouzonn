@@ -64,11 +64,11 @@ Radar de repositorios de GitHub que crecen de verdad, antes de volverse mainstre
 <tr>
 <td width="50%" valign="top">
 
-### 🖥️ [OpenMoba Term](https://github.com/AgustinBouzonn/open-moba-term)
+### 🛡️ [AI-Guard](https://github.com/AgustinBouzonn/ai-guard)
 
-Gestor de sesiones multi-protocolo: **SSH, SFTP, RDP y VNC** en una sola app. Credenciales en el keychain nativo, pestañas y worker threads para los protocolos pesados.
+Validación por niveles para código escrito por agentes de IA: revisa solo lo que cambió y avisa en milisegundos. Hasta **20x más rápido** que correr todo el proyecto, con la RAM bajo control.
 
-`TypeScript` `Electron` `React` `Zustand`
+`Go` `Agentes de IA` `Developer tools` `Claude Code`
 
 </td>
 <td width="50%" valign="top">
@@ -85,9 +85,8 @@ PWA que genera cifrados, acordes y letras de cualquier canción con **Google Gem
 
 **Más proyectos**
 
-- 📚 **[Awesome IA Argentina](https://github.com/AgustinBouzonn/Awesome-IA)**: lista curada de carreras, datasets y comunidades de IA en Argentina.
 - 🖱️ **[AntiBloqueo](https://github.com/AgustinBouzonn/mouse-antibloqueo)**: evita que Windows bloquee la sesión por inactividad, con un solo script de PowerShell.
-- ⭐ **[GitHub Stars](https://github.com/AgustinBouzonn/github-stars)**: catálogo de más de 1.000 repos destacados en 21 categorías, actualizado automáticamente cada semana.
+- ⭐ **[GitHub Stars](https://github.com/AgustinBouzonn/my-repos-vault)**: catálogo de más de 1.000 repos destacados en 21 categorías, actualizado automáticamente cada semana.
 
 ## Ahora mismo
 

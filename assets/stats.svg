@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="182" viewBox="0 0 330 182" role="img" aria-label="Estadísticas de GitHub">
+<style>.t{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#7aa2f7}.l{font:400 14px 'Segoe UI',Ubuntu,sans-serif;fill:#c0caf5}.v{font:700 14px 'Segoe UI',Ubuntu,sans-serif;fill:#c0caf5}.m{font:400 11px 'Segoe UI',Ubuntu,sans-serif;fill:#565f89}</style>
+<rect width="330" height="182" rx="6" fill="#1a1b27"/>
+<text x="25" y="35" class="t">Estadísticas de GitHub</text>
+<text x="25" y="70" class="l">Estrellas en mis repos</text><text x="300" y="70" class="v" text-anchor="end">6</text><text x="25" y="98" class="l">Repos propios públicos</text><text x="300" y="98" class="v" text-anchor="end">7</text><text x="25" y="126" class="l">Seguidores</text><text x="300" y="126" class="v" text-anchor="end">50</text><text x="25" y="154" class="l">Commits públicos</text><text x="300" y="154" class="v" text-anchor="end">125</text>
+</svg>

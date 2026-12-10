@@ -119,8 +119,8 @@ PWA que genera cifrados, acordes y letras de cualquier canción con **Google Gem
 
 <div align="center">
 
-<img height="165" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=AgustinBouzonn&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=7aa2f7&text_color=c0caf5"/>
-<img height="165" alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AgustinBouzonn&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5"/>
+<img height="165" alt="Estadísticas de GitHub" src="assets/stats.svg"/>
+<img height="165" alt="Lenguajes más usados" src="assets/top-langs.svg"/>
 
 <img alt="Racha de contribuciones" src="https://streak-stats.demolab.com/?user=AgustinBouzonn&theme=tokyonight&hide_border=true&background=1a1b27&stroke=7aa2f7&ring=7aa2f7&fire=7aa2f7&currStreakNum=c0caf5&currStreakLabel=7aa2f7&sideNums=c0caf5&sideLabels=7aa2f7&dates=565f89"/>
 

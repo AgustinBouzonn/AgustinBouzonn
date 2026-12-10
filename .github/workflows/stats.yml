@@ -1,0 +1,28 @@
+name: Actualizar estadísticas
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todos los días
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [scripts/stats.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar tarjetas
+        run: python3 scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar si cambiaron
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Actualizar tarjetas de estadísticas" && git push)
